@@ -14,3 +14,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<h2>🐍 My GitHub Contribution Snake</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/saimmasood/saimmasood/output/github-snake-dark.svg">
+
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/saimmasood/saimmasood/output/github-snake.svg">
+
+  <img alt="GitHub Snake Animation"
+    src="https://raw.githubusercontent.com/saimmasood/saimmasood/output/github-snake.svg">
+</picture>
