@@ -1,4 +1,4 @@
-## Hi there 👋
+## 
 
 <!--
 **saimmasood/saimmasood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<h2>🐍 My GitHub Contribution Snake</h2>
+<h2>Snake</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
